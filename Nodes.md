@@ -306,3 +306,39 @@ JSON:
    "Size": []
 }
 ````
+
+
+
+# Hide Text Node
+
+This node can hide some answers in a dialogue.
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/e8753a7a-e94c-42f4-8838-45d00cb396d3)
+
+JSON:
+````
+{
+   "Inputs": [
+      {
+         "Type": 0
+      }
+   ],
+   "Name": "HideTextNode",
+   "Outputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Position": [
+      860,
+      670
+   ],
+   "Size": []
+}
+````
