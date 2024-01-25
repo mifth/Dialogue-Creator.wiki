@@ -189,7 +189,8 @@ JSON:
 
 Set Text Node is used to replace text during a dialogue.
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/f8c2a229-9df1-4ab2-a518-9acd2f2175cd)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/067570f9-2d2a-4e4d-8bb1-dcc86a491070)
+
 
 JSON:
 ````
