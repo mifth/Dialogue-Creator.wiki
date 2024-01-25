@@ -239,3 +239,33 @@ JSON:
    ]
 }
 ````
+
+
+
+# Character Node
+
+Character Node represents a character in a game.
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/65a695f9-6819-4f15-ad11-b7da86d79923)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/0ba7715c-4cba-4c93-a9e3-ae441fb20a12)
+
+
+JSON:
+````
+{
+   "CharacterID": 0,
+   "CharacterName": "Marina",
+   "CharacterTexture": 1,
+   "Inputs": [],
+   "Name": "CharacterNode",
+   "Outputs": [],
+   "Position": [
+      -940,
+      290
+   ],
+   "Size": [
+      338,
+      396.999969482422
+   ]
+}
+````
