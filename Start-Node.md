@@ -28,6 +28,8 @@ JSON:
 ````
 
 
+
+
 # Dialogue Node
 
 This is the main node which represents dialogue data. It contains a main text(MainText) and answers(TextSlots).
