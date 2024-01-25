@@ -246,7 +246,7 @@ JSON:
 
 Character Node represents a character in a game.
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/65a695f9-6819-4f15-ad11-b7da86d79923)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/2f4ce2cd-e0df-45f9-8883-ed0dd7ca8e25)
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/0ba7715c-4cba-4c93-a9e3-ae441fb20a12)
 
 
