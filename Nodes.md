@@ -311,7 +311,7 @@ JSON:
 
 # Hide Text Node
 
-This node can hide some answers in a dialogue.
+This node can hide/unhide text in a dialogue.
 
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/e8753a7a-e94c-42f4-8838-45d00cb396d3)
 
