@@ -270,3 +270,39 @@ JSON:
    ]
 }
 ````
+
+
+
+# Enable Text Node
+
+This node can enable/disable text in a dialogue node.
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/1d8e00de-74fc-4450-9293-393a6286d71e)
+
+JSON:
+````
+{
+   "Inputs": [
+      {
+         "Type": 0
+      }
+   ],
+   "Name": "EnableTextNode",
+   "Outputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Position": [
+      370,
+      300
+   ],
+   "Size": []
+}
+````
