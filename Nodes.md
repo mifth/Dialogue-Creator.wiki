@@ -97,3 +97,45 @@ JSON:
 ````
 
 
+
+
+# Action Node
+
+This node represents any action in a game and can store any JSON data.
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/98cb2729-fd45-4c61-b0f6-51b4be51f621)
+
+JSON:
+````
+{
+   "ActionName": "Check",
+   "ActionText": {
+      "Text": "{\n\"Type\": \"HasItems\",\n\"Items\": [\n\"Apple\": 4, \"Banana\": 2\n]\n}"
+   },
+   "Inputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Name": "ActionNode",
+   "Outputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 0
+      }
+   ],
+   "Position": [
+      560,
+      180
+   ],
+   "Size": [
+      419.591979980469,
+      363.017791748047
+   ]
+}
+````
