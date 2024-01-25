@@ -182,3 +182,59 @@ JSON:
    ]
 }
 ````
+
+
+
+# Set Text Node
+
+Set Text Node is used to replace text during a dialogue.
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/f8c2a229-9df1-4ab2-a518-9acd2f2175cd)
+
+JSON:
+````
+{
+   "Inputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Name": "SetTextNode",
+   "Outputs": [
+      {
+         "Type": 0
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Position": [
+      676.046691894531,
+      290.942901611328
+   ],
+   "Size": [
+      413.900085449219,
+      324.099884033203
+   ],
+   "TextSlots": [
+      {
+         "Text": "{\"Eng\": \"Hey, hello friend!\",}"
+      },
+      {
+         "Text": "{\"Eng\": \"Greetings!\",}"
+      }
+   ]
+}
+````
