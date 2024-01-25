@@ -244,7 +244,7 @@ JSON:
 
 # Character Node
 
-Character Node represents a character in a game.
+Character Node represents a character in a dialogue.
 
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/2f4ce2cd-e0df-45f9-8883-ed0dd7ca8e25)
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/0ba7715c-4cba-4c93-a9e3-ae441fb20a12)
