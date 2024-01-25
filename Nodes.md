@@ -139,3 +139,46 @@ JSON:
    ]
 }
 ````
+
+
+
+# Text Node
+
+The Text Node is used to set up default texts and make them more procedural and random. 
+
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/67681b53-3d4a-43d7-828d-b8d7585c3f2b)
+
+JSON:
+````
+{
+   "Inputs": [],
+   "Name": "TextNode",
+   "Outputs": [
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      },
+      {
+         "Type": 1
+      }
+   ],
+   "Position": [
+      380,
+      320
+   ],
+   "Size": [
+      416.281036376953,
+      317.413146972656
+   ],
+   "TextSlots": [
+      {
+         "Text": "{\"Eng\": \"Hey! How are you?\",}"
+      },
+      {
+         "Text": "{\"Eng\": \"What are you doing here?\",}"
+      }
+   ]
+}
+````
