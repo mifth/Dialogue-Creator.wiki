@@ -103,15 +103,21 @@ JSON:
 
 This node represents any action in a game and can store any JSON data.
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/98cb2729-fd45-4c61-b0f6-51b4be51f621)
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/a927fe8d-334a-4048-8d7e-c55dffa1c5b8)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/69594adf-803d-4d73-accd-1145e54de1db)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/ac135dbb-442e-416f-9b88-9e990a478eff)
 
 JSON:
 ````
 {
-   "ActionName": "Check",
+   "ActionName": "HasItem",
+   "ActionPorts": {
+      "Texts": [
+         "True",
+         "False"
+      ]
+   },
    "ActionText": {
-      "Text": "{\n\"Type\": \"HasItems\",\n\"Items\": [\n\"Apple\": 4, \"Banana\": 2\n]\n}"
+      "Text": "{\n\"Apple\": 5, \"Banana\": 2\n}"
    },
    "Inputs": [
       {
@@ -131,12 +137,12 @@ JSON:
       }
    ],
    "Position": [
-      560,
-      180
+      1150,
+      340
    ],
    "Size": [
-      419.591979980469,
-      363.017791748047
+      294.999145507813,
+      299
    ]
 }
 ````
