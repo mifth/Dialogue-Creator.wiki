@@ -34,7 +34,8 @@ JSON:
 
 This is the main node which represents dialogue data. It contains a main text(MainText) and answers(TextSlots).
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/9ea9a161-906e-4526-939a-cda2ae0478b7)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/19aa680c-a906-4edc-a50f-55a623f431d9)
+
 
 JSON:
 ````
