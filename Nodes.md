@@ -103,8 +103,9 @@ JSON:
 
 This node represents any action in a game and can store any JSON data.
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/69594adf-803d-4d73-accd-1145e54de1db)
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/ac135dbb-442e-416f-9b88-9e990a478eff)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/4390f896-5ee7-4119-b65c-bdd834cc691a)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/fca3f977-4f6a-45fd-a20f-cea4ccc80da1)
+
 
 JSON:
 ````
