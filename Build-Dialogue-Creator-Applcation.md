@@ -1,6 +1,6 @@
 # How To Build the Dialogue Creator Applcation
 
-1 Download Godot Engine 4.2+.
+1 Download [Godot Engine](https://godotengine.org/) 4.2+.
 
 2 Create a new Godot project.
 
