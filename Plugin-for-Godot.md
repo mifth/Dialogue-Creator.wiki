@@ -19,7 +19,7 @@ Just follow instructions below to succeed.
 1 Open the Dialogue Creator application and create such a setup:    
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/cb7ee7f3-d6e1-410b-aecf-21c1aeb05f10)
 
-If you are lazy you can just save this text to JSON, haha:
+Or you can just save this text to JSON file:
 ````
 {
    "Connections": [
