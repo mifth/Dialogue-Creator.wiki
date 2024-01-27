@@ -32,10 +32,11 @@ Create a scene and add such [a Script](https://github.com/mifth/Dialogue-Creator
 
 Then run the scene and as a result you will get such a log:
 ````
-Start Node: 
+Start Node: StartNode
 Start Name: Start Quest
 Inputs: []
 Outputs: [{ "Type": 0 }]
+ 
 NEXT NODE: DCDialogueNode
 CharacterID: 0
 Main Text: 
@@ -45,6 +46,7 @@ Yes, what can you propose?
 Nevermind
 Inputs: [{ "Type": 0 }, { "Type": 1 }, { "Type": 1 }, { "Type": 1 }]
 Outputs: [{ "Type": 0 }, { "Type": 0 }, { "Type": 0 }]
+ 
 NEXT NODE: DCActionNode
 ActionName: MyAction
 ActionText: 
