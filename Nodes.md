@@ -34,11 +34,14 @@ JSON:
 
 This is the main node which represents dialogue data. It contains a main text(MainText) and answers(TextSlots).
 
-![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/604184bf-e01c-4cb4-938c-15b4ecfa2883)
+![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/9ea9a161-906e-4526-939a-cda2ae0478b7)
 
 JSON:
 ````
 {
+   "Character": {
+      "Id": 0
+   },
    "Inputs": [
       {
          "Type": 0
@@ -57,7 +60,7 @@ JSON:
       }
    ],
    "MainText": {
-      "Text": "{\"Eng\": \"Hodor\",}"
+      "Text": "{\"Eng\": \"Hello, let's talk about something!\",}"
    },
    "Name": "DialogueNode",
    "Outputs": [
@@ -75,22 +78,22 @@ JSON:
       }
    ],
    "Position": [
-      415.092468261719,
-      128.960174560547
+      1270,
+      270
    ],
    "Size": [
-      549.834716796875,
-      369.231323242188
+      470,
+      367
    ],
    "TextSlots": [
       {
-         "Text": "{\"Eng\": \"Winter is coming\",}"
+         "Text": "{\"Eng\": \"My answer 1\",}"
       },
       {
-         "Text": "{\"Eng\": \"Winter is coming\",}"
+         "Text": "{\"Eng\": \"My answer 2\",}"
       },
       {
-         "Text": "{\"Eng\": \"Winter is coming\",}"
+         "Text": "{\"Eng\": \"My answer 2\",}"
       }
    ]
 }
