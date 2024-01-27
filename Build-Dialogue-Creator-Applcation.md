@@ -4,7 +4,7 @@
 
 2 Create a new Godot project.
 
-3 Download this repository and copy the "addons" folder to your "MyProject/addons" folder. Two plugins will be copied to your project.
+3 Download this repository and copy the "addons" folder to your "MyProject/addons" folder. dialoguecreator and dialoguecreatorgame plugins must be copied to the project. 
 ![image](https://github.com/mifth/Dialogue-Creator/assets/2251298/879d499f-a132-4275-b5c3-6c0d8eafb70b)
 
 4 Enable plugins in Project->Project Settings->Plugins
