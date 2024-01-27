@@ -97,3 +97,6 @@ if node_data.node_class_key in DCGUtils.live_nodes:
 
 
 
+# Other Examples
+There is also a nice example how dialogue running is done in the DC application. Pleas, check out the [DCPlayScene.gd](https://github.com/mifth/Dialogue-Creator/blob/main/addons/dialoguecreator/Scripts/PlayScene/DCPlayScene.gd) file.
+
