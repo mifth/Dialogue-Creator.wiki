@@ -27,7 +27,7 @@ Or you can just save [this text](https://github.com/mifth/Dialogue-Creator/blob/
 
 ## Run Dialogue in Your Godot Project
 
-Create a scene and add such [a Script](https://github.com/mifth/Dialogue-Creator/blob/main/Wiki/PluginForGodotExamples/DialogueTest.gd):
+Create a scene and add such a [script](https://github.com/mifth/Dialogue-Creator/blob/main/Wiki/PluginForGodotExamples/DialogueTest.gd):
 
 
 Then run the scene and as a result you will get such a log:
@@ -57,6 +57,42 @@ Ports Names:
 Choice 1
 Choice 2
 Choice 3
+````
+
+
+
+
+## Important Variables
+The main [script](https://github.com/mifth/Dialogue-Creator/blob/main/Wiki/PluginForGodotExamples/DialogueTest.gd) variables are dc_data([DCGDialogueData](https://github.com/mifth/Dialogue-Creator/blob/main/addons/dialoguecreatorgame/Scripts/Dialogue/DCGDialogueData.gd)) and live_nodes_js.
+
+### dc_data
+dc_data is [DCGDialogueData](https://github.com/mifth/Dialogue-Creator/blob/main/addons/dialoguecreatorgame/Scripts/Dialogue/DCGDialogueData.gd) class which parses a json file and stores data_js and nodes_by_name dictionaries.
+
+data_js is parsed data from a json file.
+nodes_by_name is a dictionary of DCGDialogueData.NodeData objects which contain some information mainly for running dialogue nodes.
+
+data_js and nodes_by_name should not be modified during running dialogues but you can always get any data from it.
+
+
+### live_nodes_js
+live_nodes_js is a dictionary which contains copies of nodes from the data_js. These nodes can be modified during running dialogues (changed and replaced text slots, enable/disable texts, hide/unhide text slots).
+
+live_nodes_js can contain new data for texts:
+["TextSlots"][0]["LiveText"]. The "LiveText" is a modified text during running dialogues. To get current text in DialogueNode or ActionNode please always use this functions:
+````
+# For DialogueNode and ActionNode only!
+if node_data.node_class_key in DCGUtils.live_nodes:
+    var live_node_js = self.dc_data.get_live_node_js(node_data, self.live_nodes_js)
+
+    var text_str
+    if node_data.node_class_key == DCGUtils.DialogueNode
+        text_str = self.dc_data.get_text_of_text_slot(live_node_js["TextSlots"][0])
+
+        # Get Text By Language
+        var text_slot_text = self.dc_data.get_text_by_lang(text_str, "Eng")
+
+    elif node_data.node_class_key == DCGUtils.ActionNode:
+        text_str = self.dc_data.get_text_of_text_slot(live_node_js["ActionText"])
 ````
 
 
