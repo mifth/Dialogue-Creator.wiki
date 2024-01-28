@@ -27,7 +27,7 @@ Or you can just save [this text](https://github.com/mifth/Dialogue-Creator/blob/
 
 ## Run Dialogue in Your Godot Project
 
-Create a scene and add such a [script](https://github.com/mifth/Dialogue-Creator/blob/main/Wiki/PluginForGodotExamples/DialogueTest.gd):
+Create a scene and add such this [DialogueTest.gd](https://github.com/mifth/Dialogue-Creator/blob/main/Wiki/PluginForGodotExamples/DialogueTest.gd):
 
 
 Then run the scene and as a result you will get such a log:
